@@ -1,0 +1,6 @@
+@RequestExecutionService_HostAddress = http://localhost:5043
+
+GET {{RequestExecutionService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

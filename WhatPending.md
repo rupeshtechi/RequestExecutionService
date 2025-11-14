@@ -1,0 +1,12 @@
+# if time allwed, what have been implemented 
+- More Unit test 
+- More integration test 
+- May have used mock more data and urls
+- more validators with clear Transient vs Non-Transient:
+- May have implemented Logger ( srilog) better way to use file or appinsoght 
+- Configuration & Environment
+   - Externalize configuration (e.g., retries defaults, max body size, logging verbosity) via environment variables or appsettings. Provide sane defaults.
+- Containerization
+   - Provide a Dockerfile (multi-stage) producing a small runtime image. Include instructions to build and run.
+- auth and authorization
+-caching 

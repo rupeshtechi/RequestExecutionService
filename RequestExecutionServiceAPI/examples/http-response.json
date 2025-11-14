@@ -1,0 +1,16 @@
+{
+  "RequestId": "123",
+  "CorrelationId": null,
+  "ExecutorType": "Http",
+  "StartTimestampUtc": "2025-11-12T12:00:00Z",
+  "EndTimestampUtc": "2025-11-12T12:00:01Z",
+  "Status": "Success",
+  "Attempts": [
+    { "AttemptNumber": 1, "Outcome": "Success", "Duration": "00:00:01", "ErrorMessage": null }
+  ],
+  "Result": {
+    "StatusCode": 200,
+    "Headers": { "Content-Type": "application/json" },
+    "Body": "{...truncated...}"
+  }
+}

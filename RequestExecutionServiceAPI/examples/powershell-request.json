@@ -1,0 +1,7 @@
+{
+  "ExecutorType": "PowerShell",
+  "Method": "POST",
+  "Path": "/ps",
+  "Headers": { "X-Request-Id": "456" },
+  "Body": "Get-Mailbox"
+}

@@ -1,0 +1,20 @@
+{
+  "RequestId": "456",
+  "CorrelationId": null,
+  "ExecutorType": "PowerShell",
+  "StartTimestampUtc": "2025-11-12T12:00:00Z",
+  "EndTimestampUtc": "2025-11-12T12:00:01Z",
+  "Status": "Success",
+  "Attempts": [
+    { "AttemptNumber": 1, "Outcome": "Success", "Duration": "00:00:01", "ErrorMessage": null }
+  ],
+  "Result": {
+    "Command": "Get-Mailbox",
+    "SessionId": "abc-123",
+    "SessionCreated": true,
+    "SessionDisposed": true,
+    "StdOut": "Simulated output for Get-Mailbox",
+    "StdErr": "",
+    "Objects": [ { "Name": "SampleObject", "Value": 123 } ]
+  }
+}

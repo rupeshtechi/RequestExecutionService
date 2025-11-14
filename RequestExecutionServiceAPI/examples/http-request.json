@@ -1,0 +1,8 @@
+{
+  "ExecutorType": "Http",
+  "Method": "GET",
+  "Path": "https://httpbin.org/get",
+  "Query": { "foo": "bar" },
+  "Headers": { "X-Request-Id": "123", "Authorization": "Bearer abcdef" },
+  "Body": null
+}
